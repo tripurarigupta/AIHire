@@ -98,7 +98,7 @@ export default function Login() {
               </button>
             </div>
           </div>
-
+          {` Demo:- demo@gmail.com,  demo12345`}
           <button
             type="submit"
             disabled={loading}
