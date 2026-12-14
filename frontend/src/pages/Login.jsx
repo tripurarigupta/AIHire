@@ -98,7 +98,38 @@ export default function Login() {
               </button>
             </div>
           </div>
+          <div className="p-2.5 bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 rounded-lg text-xs space-y-2">
+            <p className="font-semibold text-slate-800 dark:text-slate-200">Quick Demo Access</p>
+            <div className="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setEmail("demo@gmail.com");
+                  setPassword("demo12345");
+                }}
+                className="flex flex-col items-start p-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 rounded-md transition text-left"
+              >
+                <span className="font-semibold text-indigo-600 dark:text-indigo-400">Candidate Demo</span>
+                <span className="font-mono text-[10px] text-slate-500 dark:text-slate-400 truncate w-full">
+                  demo@gmail.com
+                </span>
+              </button>
 
+              <button
+                type="button"
+                onClick={() => {
+                  setEmail("demo2@gmail.com"); 
+                  setPassword("demo212345");   
+                }}
+                className="flex flex-col items-start p-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 rounded-md transition text-left"
+              >
+                <span className="font-semibold text-indigo-600 dark:text-indigo-400">Recruiter Demo</span>
+                <span className="font-mono text-[10px] text-slate-500 dark:text-slate-400 truncate w-full">
+                  demo2@gmail.com
+                </span>
+              </button>
+            </div>
+          </div>
           <button
             type="submit"
             disabled={loading}
