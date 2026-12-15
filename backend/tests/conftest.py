@@ -2,7 +2,7 @@ import os
 
 # Fallback env vars for CI/GitHub Actions where .env does not exist.
 os.environ.setdefault("DATABASE_URL", "sqlite:///:memory:")
-os.environ.setdefault("SECRET_KEY", "test-secret-key-for-pytest-only-123456")
+os.environ.setdefault("JWT_SECRET_KEY", "test-secret-key-for-pytest-only-123456")
 os.environ.setdefault("LLM_ENABLED", "false")
 
 import pytest

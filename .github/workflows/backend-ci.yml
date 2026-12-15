@@ -32,6 +32,6 @@ jobs:
       - name: Run Pytest Suite
         env:
           DATABASE_URL: "sqlite:///./ci_test.db"
-          SECRET_KEY: "github-actions-ci-secret-key-12345"
+          JWT_SECRET_KEY: "github-actions-ci-secret-key-12345"
           LLM_ENABLED: "false"
         run: pytest -v
